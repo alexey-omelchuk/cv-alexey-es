@@ -2,13 +2,13 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { IconSchool, IconChevronRight, IconCode, IconRocket } from "@tabler/icons-react";
-import { EncryptedText } from "./ui/encrypted-text";
+import { EncryptedText } from "../ui/encrypted-text";
 export const EducationSection = () => {
   const hardSkills = [
-    "IA, LLMs y Agentes (LangChain, n8n)", 
-    "Contenedores y Servidores (Docker, Linux/WSL)",
+    "IA, LLMs y Agentes (LangChain, LangGraph, RAG, n8n)", 
+    "Contenedores y Cloud (Docker, Linux/WSL, Azure, GCP)",
     "APIs e Integraciones (Postman, BurpSuite)",
-    "Ciberseguridad Ofensiva (eCPPTv3)",
+    "Ciberseguridad Ofensiva (eCPPTv3, eJPTv2)",
     "Desarrollo Full-stack",
     "Bases de Datos y SQL"
   ];
@@ -97,7 +97,7 @@ export const EducationSection = () => {
             </div>
 
             {/* Texto Principal */}
-            <div className="text-slate-300 leading-relaxed text-lg md:text-xl space-y-6 text-justify font-light">
+            <div className="text-slate-300 leading-relaxed text-lg md:text-xl space-y-6 text-left md:text-justify font-light">
               <p>
                 Actualmente estoy cursando en <span className="text-cyan-400 font-bold">5º del Doble Grado en Ingeniería Informática y ADE</span> en la UPV. Dentro de la universidad, me centro en consolidar una base sólida en <span className="text-white font-medium">arquitectura de software, análisis de sistemas y fundamentos de gestión empresarial</span>, aplicando este rigor académico a proyectos de automatización e IA.
               </p>

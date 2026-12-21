@@ -11,7 +11,7 @@ import {
   IconBrain,
   IconBrandLinkedin
 } from "@tabler/icons-react";
-import { EncryptedText } from "./ui/encrypted-text";
+import { EncryptedText } from "../ui/encrypted-text";
 
 export const AboutMeSection = () => {
   const contactInfo = [
@@ -72,7 +72,7 @@ export const AboutMeSection = () => {
                 </h3>
               </div>
 
-              <div className="space-y-6 text-slate-300 text-lg leading-relaxed text-justify font-light">
+              <div className="space-y-6 text-slate-300 text-lg leading-relaxed text-left md:text-justify font-light">
                 <p>
                   Estoy en el <span className="text-cyan-400 font-bold">5º año</span> del  <span className="text-white font-bold">Doble Grado de Ingeniería Informática y Administración y Dirección de Empresas (ADE).</span> <br></br>¿Por qué las dos? Porque me niego a ser el típico que solo sabe picar código sin entender para qué sirve lo que está haciendo. Desde el principio tengo claro que de nada sirve ser el mejor programador si no ayuda a la empresa a ser más eficiente o a vender más.
                 </p>
@@ -82,7 +82,7 @@ export const AboutMeSection = () => {
                 </p>
 
                 <p>
-                  Sobre la <span className="text-emerald-400 font-bold">IA</span>: No la veo como un juguete para solamente hacer resúmenes, sino como una herramienta de productividad bestial. Me manejo bien con <span className="text-emerald-400 font-medium whitespace-nowrap">LLMs, LangChain y n8n</span>. La uso para automatizar las tareas pesadas (ej: agentes WhatsApp/Telegram, chatbots, sistemas RAG...) y centrarme en lo que de verdad importa. Para mí, la IA es el puente que faltaba para que la tecnología y el negocio se entiendan de una vez por todas.
+                  Sobre la <span className="text-emerald-400 font-bold">IA</span>: No la veo como un juguete para solamente hacer resúmenes, sino como una herramienta de productividad bestial. Me manejo bien con <span className="text-emerald-400 font-medium">LLMs, LangChain, LangGraph y n8n</span>. Ahora mismo desarrollo <span className="text-emerald-400 font-medium">agentes de IA seguros en Nunsys</span> (ejecución de código aislada, sistemas multiagente, RAG), y en <span className="text-violet-400 font-medium">CISEC</span> hice pentests autorizados y herramientas de seguridad ofensiva. La uso para automatizar las tareas pesadas (ej: agentes WhatsApp/Telegram, chatbots, sistemas RAG...) y centrarme en lo que de verdad importa. Para mí, la IA es el puente que faltaba para que la tecnología y el negocio se entiendan de una vez por todas.
                 </p>
 
                 <p className="text-slate-400 italic text-base">

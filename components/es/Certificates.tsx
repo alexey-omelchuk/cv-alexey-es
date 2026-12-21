@@ -5,7 +5,7 @@ import Image from "next/image";
 import { CardBody, CardContainer, CardItem } from "@/components/ui/3d-card";
 import { motion, AnimatePresence } from "framer-motion";
 import { IconX, IconZoomIn, IconShieldCheck, IconCertificate } from "@tabler/icons-react";
-import { EncryptedText } from "./ui/encrypted-text";
+import { EncryptedText } from "../ui/encrypted-text";
 
 interface Certificate {
   title: string;
@@ -57,6 +57,13 @@ const certificates: Certificate[] = [
     image: "/certs/wifi-hacking.webp", 
     id: "2a07c198cb5a4b49a646cb8268362ed2",
     skills: ["Redes", "Ciberseguridad", "WiFi Hacking", "Wireless Security", "Aircrack-ng", "WPA/WPA2"],
+  },
+  {
+    title: "Junior Penetration Tester (eJPTv2)",
+    issuer: "INE Security",
+    image: "/certs/ejptv2.webp",
+    id: "160401303",
+    skills: ["Pentesting", "Pivoting", "Seguridad de redes", "Web Hacking", "Linux", "Windows", "Metasploit"],
   },
   {
     title: "Personalización Profesional de Linux desde cero",

@@ -8,7 +8,7 @@ import {
 } from "@tabler/icons-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { EncryptedText } from "./ui/encrypted-text";
+import { EncryptedText } from "../ui/encrypted-text";
 
 export function LinkedInPostsSection() {
   return (
